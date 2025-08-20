@@ -1,0 +1,56 @@
+/* Slider input styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 250px;
+  height: 6px;
+  border-radius: 5px;
+  background: #ddd;
+  outline: none;
+  margin: 8px 0;
+}
+
+/* Slider track */
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 5px;
+  background: linear-gradient(to right, #f39c12, #f1c40f);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 5px;
+  background: linear-gradient(to right, #f39c12, #f1c40f);
+}
+
+/* Slider thumb (handle) */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f39c12;
+  cursor: pointer;
+  margin-top: -6px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f39c12;
+  cursor: pointer;
+}
+
+/* Rating number next to slider */
+[id^="rating-output-"] {
+  font-weight: bold;
+  margin-left: 6px;
+  color: #333;
+}
+
+/* Stars display on profile view */
+.bp-field .field-content {
+  font-size: 1.2em;
+  color: #f39c12;
+}
